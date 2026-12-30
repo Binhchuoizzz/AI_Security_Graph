@@ -35,7 +35,7 @@ numpy>=1.26.4
 # nào nổi lên. Đây chính là nguyên nhân CI đỏ liên tục từ 2026-07-17.
 # Ghim phiên bản vì tương thích pickle nhạy với version của sklearn/LightGBM.
 scikit-learn==1.7.2
-lightgbm==4.6.0
+lightgbm==4.7.0
 
 # ==========================================
 # 4. USER INTERFACE (Giao diện HITL)
